@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============ text ============ -->
+    <style name="Unblock.Text.Title" parent="">
+        <item name="android:textSize">27sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/unblock_text</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="Unblock.Text.Section" parent="">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/unblock_text_muted</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.09</item>
+    </style>
+
+    <style name="Unblock.Text.RowTitle" parent="">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/unblock_text</item>
+    </style>
+
+    <style name="Unblock.Text.Body" parent="">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/unblock_text</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <style name="Unblock.Text.Caption" parent="">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/unblock_text_muted</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <!-- ============ containers ============ -->
+    <style name="Unblock.Card" parent="">
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:padding">@dimen/card_padding</item>
+        <item name="android:layout_marginTop">8dp</item>
+    </style>
+
+    <style name="Unblock.Card.Clickable" parent="Unblock.Card">
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+    </style>
+
+    <style name="Unblock.Icon.Nav" parent="">
+        <item name="android:layout_width">@dimen/icon_nav</item>
+        <item name="android:layout_height">@dimen/icon_nav</item>
+        <item name="android:layout_marginEnd">14dp</item>
+        <item name="android:tint">@color/unblock_primary</item>
+        <item name="android:layout_gravity">center_vertical</item>
+    </style>
+
+    <style name="Unblock.Button.Primary" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+
+    <style name="Unblock.Button.Secondary" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:textColor">@color/unblock_primary</item>
+        <item name="strokeColor">@color/unblock_stroke</item>
+    </style>
+
+</resources>

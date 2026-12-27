@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Unblock" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#2F8F84</item>
+        <item name="colorOnPrimary">#06231F</item>
+        <item name="colorPrimaryContainer">#12423C</item>
+        <item name="colorOnPrimaryContainer">#CDEDE7</item>
+        <item name="colorSecondary">#F08A5D</item>
+        <item name="colorOnSecondary">#2A1206</item>
+
+        <item name="android:colorBackground">#0E1214</item>
+        <item name="colorSurface">#161C1F</item>
+        <item name="colorOnSurface">#E8EDEF</item>
+        <item name="colorOutline">#2A3337</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">#0E1214</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">#0E1214</item>
+    </style>
+</resources>

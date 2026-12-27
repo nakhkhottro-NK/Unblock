@@ -1,0 +1,36 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Unblock" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- brand -->
+        <item name="colorPrimary">@color/unblock_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/unblock_primary_soft</item>
+        <item name="colorOnPrimaryContainer">@color/unblock_primary_dark</item>
+        <item name="colorSecondary">@color/unblock_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- surfaces -->
+        <item name="android:colorBackground">@color/unblock_bg</item>
+        <item name="colorSurface">@color/unblock_surface</item>
+        <item name="colorOnSurface">@color/unblock_text</item>
+        <item name="colorOutline">@color/unblock_stroke</item>
+
+        <!-- window -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/unblock_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/unblock_bg</item>
+    </style>
+
+    <style name="Theme.Unblock" parent="Base.Theme.Unblock">
+        <item name="android:windowAnimationStyle">@style/Unblock.WindowAnimation</item>
+    </style>
+
+    <!-- Short, calm screen transitions: a small rise and a fade, never a slide show. -->
+    <style name="Unblock.WindowAnimation" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/fade_in</item>
+        <item name="android:activityOpenExitAnimation">@anim/fade_out</item>
+        <item name="android:activityCloseEnterAnimation">@anim/fade_in</item>
+        <item name="android:activityCloseExitAnimation">@anim/fade_out</item>
+    </style>
+</resources>

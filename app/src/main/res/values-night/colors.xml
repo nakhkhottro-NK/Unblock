@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Night palette: same roles as values/colors.xml, quieter and warmer.
+         Calm deep teal stays the brand; orange still means urgent, never decoration. -->
+    <color name="unblock_primary">#2F8F84</color>
+    <color name="unblock_primary_dark">#CDEDE7</color>
+    <color name="unblock_primary_soft">#12423C</color>
+    <color name="unblock_accent">#F08A5D</color>
+    <color name="unblock_accent_soft">#3A2117</color>
+    <color name="unblock_success">#4CC2A4</color>
+    <color name="unblock_success_soft">#12352C</color>
+
+    <color name="unblock_bg">#0E1214</color>
+    <color name="unblock_surface">#161C1F</color>
+    <color name="unblock_stroke">#2A3337</color>
+
+    <color name="unblock_text">#E8EDEF</color>
+    <color name="unblock_text_muted">#9BA8AF</color>
+    <color name="unblock_chip">#232B2F</color>
+</resources>

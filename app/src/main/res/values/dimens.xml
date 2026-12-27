@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="card_radius">20dp</dimen>
+    <dimen name="card_padding">18dp</dimen>
+    <dimen name="gap">12dp</dimen>
+    <dimen name="gap_large">24dp</dimen>
+    <dimen name="icon_nav">26dp</dimen>
+    <dimen name="icon_badge">42dp</dimen>
+</resources>

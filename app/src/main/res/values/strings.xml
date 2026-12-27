@@ -1,0 +1,151 @@
+<resources>
+    <string name="app_name">Unblock</string>
+    <string name="tagline">We don\'t block your apps.\nWe block the interruptions.</string>
+
+    <string name="permission_title">Notification access</string>
+    <string name="permission_on">Watching is ON — nothing will be lost.</string>
+    <string name="permission_off">Watching is OFF. Unblock cannot hold anything yet.</string>
+    <string name="open_settings">Allow Unblock</string>
+    <string name="open_settings_again">Open settings</string>
+
+    <string name="section_now">Right now</string>
+    <string name="today_idle">No session running — start one when you need quiet.</string>
+    <string name="today_running">Session running — everything except urgent messages is waiting.</string>
+    <string name="today_held">held</string>
+    <string name="today_passed">passed</string>
+    <string name="today_focus">focus</string>
+    <string name="focus_title">Start a focus session</string>
+    <string name="focus_subtitle">25 minutes. Notifications wait quietly.</string>
+
+    <string name="section_screens">Your screens</string>
+    <string name="digest">Digest</string>
+    <string name="digest_subtitle">What was held, grouped by app</string>
+    <string name="stats">Statistics</string>
+    <string name="stats_subtitle">Held vs passed, week by week</string>
+    <string name="rules">Rules</string>
+    <string name="rules_subtitle">Knock, people, words, quiet hours, apps</string>
+    <string name="credits">Credits</string>
+    <string name="credits_subtitle">Five people, five modules</string>
+
+    <string name="footer">Mobile Programming · Group-1 · v1.8</string>
+
+    <string name="digest_header_empty">Nothing was held yet</string>
+    <string name="digest_empty">Your first session will fill this page.\nEverything silenced is kept here until you read it.</string>
+    <string name="channel_urgent">Urgent — passed through</string>
+    <string name="channel_urgent_desc">Messages Unblock decided you must see during a focus session.</string>
+
+    <string name="filter_session">This session</string>
+    <string name="filter_today">Today</string>
+    <string name="digest_search_hint">Search sender or text</string>
+    <string name="digest_share">Share</string>
+    <string name="digest_no_match">Nothing matches that search.</string>
+    <string name="digest_share_subject">Unblock digest</string>
+    <string name="digest_share_title">Everything Unblock held</string>
+    <string name="stats_extra_fmt">This week: %1$d min focused · busiest day %2$s</string>
+    <string name="stats_extra_empty">No finished session yet — the chart fills as you use it.</string>
+    <string name="today_last_fmt">Last session: %1$d min · %2$d held · %3$d passed</string>
+    <string name="today_last_none">No finished session yet.</string>
+
+    <!-- Focus session (M2). Fallback pass by NK, 2 Dec 2026. -->
+    <string name="focus_screen_title">Focus</string>
+    <string name="focus_idle">Notifications wait quietly until you stop.</string>
+    <string name="focus_length">Session length</string>
+    <string name="focus_min_15">15 min</string>
+    <string name="focus_min_25">25 min</string>
+    <string name="focus_min_45">45 min</string>
+    <string name="focus_countdown_idle">25:00</string>
+    <string name="focus_of_min">of %1$d min</string>
+    <string name="focus_held_zero">Nothing held yet.</string>
+    <string name="focus_held_one">%1$d notification held</string>
+    <string name="focus_held_many">%1$d notifications held</string>
+    <string name="focus_running">Session running — leave the app if you like.</string>
+    <string name="focus_finished">Session finished. Your digest is ready.</string>
+    <string name="focus_start_25">Start 25 minutes</string>
+    <string name="focus_start_fmt">Start %1$d minutes</string>
+    <string name="focus_stop">Stop session</string>
+    <string name="focus_notif_title">Focus session running</string>
+    <string name="focus_notif_text">%1$s left · %2$d held</string>
+
+    <!-- Statistics (M5) and Rules (M5). Fallback pass by NK, 2 Dec 2026. -->
+    <string name="stats_legend_held">■ Held</string>
+    <string name="stats_legend_passed">■ Passed through</string>
+    <string name="stats_no_data">No data yet. Run a focus session first.</string>
+    <string name="rules_screen_title">Rules</string>
+    <string name="rules_none_allowed">No app is always allowed yet. Tap an app to let it through.</string>
+    <string name="rules_allow_section">Apps that always pass</string>
+    <string name="rules_footer">Allowed apps are never held. Everything else waits for the digest.</string>
+    <string name="rules_keywords_section">Your words</string>
+    <string name="rules_keywords_hint">A message containing one of these words is never held — it arrives at once, even mid-session.</string>
+    <string name="rules_keywords_empty">No extra words yet. Unblock already knows urgent, asap, deadline, জরুরি and more.</string>
+    <string name="rules_keyword_hint">e.g. viva, interview</string>
+    <string name="rules_add">Add</string>
+    <string name="rules_quiet_section">Quiet hours</string>
+    <string name="rules_quiet_hint">Inside this window messages are held even without a session, except urgent ones. Leave it empty to hold only during sessions.</string>
+    <string name="rules_quiet_none">Set quiet hours</string>
+    <string name="rules_quiet_tap">Tap to choose the start and end time</string>
+    <string name="rules_quiet_scheduled">Outside the window right now</string>
+    <string name="rules_quiet_active">Quiet now — only urgent messages pass</string>
+    <string name="rules_clear">Clear</string>
+    <string name="rule_state_allowed">Allowed</string>
+    <string name="rule_state_held">Held</string>
+
+    <!-- Knock, people, recap -->
+    <string name="knock_title">Let them knock</string>
+    <string name="knock_hint">During a session, answer a held message once: “reply URGENT if it can\'t wait”. Never in groups. SMS replies may cost money.</string>
+    <string name="knock_on">On</string>
+    <string name="knock_off">Off</string>
+    <string name="people_section">People</string>
+    <string name="people_hint">Open a message in the digest and tap Always pass or Always wait.</string>
+    <string name="people_passes">%1$s — always passes</string>
+    <string name="people_waits">%1$s — always waits</string>
+    <string name="teach_pass">Always pass</string>
+    <string name="teach_wait">Always wait</string>
+    <string name="teach_pass_done">%1$s will always pass</string>
+    <string name="teach_wait_done">%1$s will always wait</string>
+    <string name="teach_removed">Rule removed for %1$s</string>
+    <string name="recap_channel">Session recap</string>
+    <string name="recap_title">Session finished</string>
+    <string name="recap_text">%1$d held, %2$d passed. Longest quiet stretch: %3$s. Tap to read the digest.</string>
+
+    <!-- Suggestions, preview, crowd signal, promises -->
+    <string name="suggest_pass">You opened %1$d held messages from %2$s. Let this person always pass? It would have let %3$d of %4$d held messages through this week.</string>
+    <string name="suggest_wait">You dismissed %1$d messages from %2$s without opening one. Should this person always wait?</string>
+    <string name="suggest_no">Not now</string>
+    <string name="preview_word">This week “%1$s” would have let %2$d of %3$d held messages through.</string>
+    <string name="crowd_title">Crowd signal</string>
+    <string name="crowd_hint">When three different people write about the same thing within ten minutes, let it through.</string>
+    <string name="promise_text">You told them you would read this later: %1$s</string>
+    <plurals name="recap_promises">
+        <item quantity="one">%1$d person is waiting for you to read.</item>
+        <item quantity="other">%1$d people are waiting for you to read.</item>
+    </plurals>
+
+    <!-- Credits (T5.4) -->
+    <string name="credits_team">The team</string>
+    <string name="credits_course">The course</string>
+    <string name="credits_instructor">Instructor: Alex</string>
+    <string name="credits_university">Zhengzhou University · Software Engineering · Grade 2024 · Group-1</string>
+    <string name="credits_built_with">Kotlin and the Android framework only — no third-party libraries.</string>
+
+    <!-- M2 focus screen (Fahim). Kept from the verified focus branch. -->
+    <string name="focus_screen_subtitle">Choose a length. Unblock holds the noise until the timer ends.</string>
+    <string name="focus_state_idle">IDLE</string>
+    <string name="focus_state_running">RUNNING</string>
+    <string name="focus_state_finished">FINISHED</string>
+    <string name="focus_status_idle">Pick a length and start when you are ready.</string>
+    <string name="focus_status_running">Focus is on. Notifications wait quietly.</string>
+    <string name="focus_status_finished">Session finished. Open the digest to read what waited.</string>
+    <string name="focus_status_finished_counts">Finished — %1$d held, %2$d passed.\nLongest quiet stretch: %3$s.</string>
+    <string name="focus_held">Held</string>
+    <string name="focus_passed">Passed</string>
+    <string name="focus_start">Start focus session</string>
+    <string name="focus_start_minutes">Start %1$d minutes</string>
+    <string name="focus_open_digest">Open digest</string>
+    <string name="focus_open_digest_subtitle">See everything that waited for you</string>
+    <string name="focus_notifications_off">Notifications are disabled for Unblock. The timer still runs, but the ongoing timer and urgent alerts cannot appear.</string>
+    <string name="focus_access_off">Notification access is off. Start the session anyway, or turn access on from the home screen.</string>
+    <string name="focus_channel_name">Focus session</string>
+    <string name="focus_channel_desc">Shows the running focus timer and how many notifications are waiting.</string>
+    <string name="focus_notification_title">Focus · %1$s left</string>
+    <string name="focus_notification_text">Held: %1$d · passed as urgent: %2$d</string>
+</resources>

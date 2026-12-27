@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand: calm deep teal = quiet, trustworthy. Orange = urgent, used only once. -->
+    <color name="unblock_primary">#17564F</color>
+    <color name="unblock_primary_dark">#0E3A35</color>
+    <color name="unblock_primary_soft">#E7F1EF</color>
+    <color name="unblock_accent">#C2410C</color>
+    <color name="unblock_accent_soft">#FDF1E8</color>
+    <color name="unblock_success">#0F7B5F</color>
+    <color name="unblock_success_soft">#EAF6F1</color>
+
+    <color name="unblock_bg">#F5F7F8</color>
+    <color name="unblock_surface">#FFFFFF</color>
+    <color name="unblock_stroke">#E3E8EB</color>
+
+    <color name="unblock_text">#101820</color>
+    <color name="unblock_text_muted">#5F6B76</color>
+    <color name="unblock_chip">#EDF1F3</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
